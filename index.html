@@ -1,1 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>SANGAREDDY DISTRICT - KALHER MANDAL</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#eef3f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b5394;
+padding:15px 25px;
+color:#fff;
+box-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+
+.logo{
+width:70px;
+height:70px;
+object-fit:contain;
+}
+
+.title{
+text-align:center;
+flex:1;
+}
+
+.title h1{
+font-size:30px;
+margin-bottom:5px;
+}
+
+.title h2{
+font-size:18px;
+font-weight:normal;
+}
+
+.search-box{
+width:95%;
+max-width:800px;
+margin:20px auto;
+}
+
+.search-box input{
+width:100%;
+padding:14px;
+font-size:17px;
+border:1px solid #ccc;
+border-radius:10px;
+outline:none;
+}
+
+.search-box input:focus{
+border-color:#0b5394;
+}
+
+.container{
+width:95%;
+max-width:1100px;
+margin:auto;
+padding-bottom:40px;
+}
+
+.place{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#fff;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 2px 6px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.place:hover{
+transform:translateY(-3px);
+}
+
+.left{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.icon{
+width:55px;
+height:55px;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:50%;
+background:#dbeeff;
+font-size:28px;
+}
+
+.info h3{
+color:#0b5394;
+margin-bottom:5px;
+}
+
+.info p{
+color:#666;
+}
+
+.open-btn{
+background:#0b5394;
+color:#fff;
+padding:10px 18px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.open-btn:hover{
+background:#1565c0;
+}
+
+footer{
+background:#0b5394;
+color:#fff;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:12px;
+}
+
+.logo{
+width:60px;
+height:60px;
+}
+
+.place{
+flex-direction:column;
+align-items:flex-start;
+gap:15px;
+}
+
+.open-btn{
+width:100%;
+text-align:center;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="ou-logo.png" alt="OU Logo" class="logo">
+
+<div class="title">
+<h1>SANGAREDDY DISTRICT</h1>
+<h2>KALHER MANDAL</h2>
+</div>
+
+<img src="otbi-logo.png" alt="OTBI Logo" class="logo">
+
+</header>
+
+<div class="search-box">
+<input
+type="text"
+id="search"
+placeholder="Search Place..."
+onkeyup="searchPlaces()">
+</div>
+
+<div class="container" id="places">
+  <!-- 1 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🚌</div>
+        <div class="info">
+            <h3>SNR-KALHER Bus Stand</h3>
+            <p>Bus Stand</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19337,77.84428" target="_blank">Open Map</a>
+</div>
+
+<!-- 2 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛣️</div>
+        <div class="info">
+            <h3>SNR-KALHER Ramreddy Road</h3>
+            <p>Road</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19275,77.84416" target="_blank">Open Map</a>
+</div>
+
+<!-- 3 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">📍</div>
+        <div class="info">
+            <h3>SNR-KALHER PVC Kalher</h3>
+            <p>Landmark</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19303,77.84403" target="_blank">Open Map</a>
+</div>
+
+<!-- 4 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏦</div>
+        <div class="info">
+            <h3>SNR-KALHER SBI Kalher</h3>
+            <p>Bank</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19253,77.84409" target="_blank">Open Map</a>
+</div>
+
+<!-- 5 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏥</div>
+        <div class="info">
+            <h3>SNR-KALHER PHC Health Centre</h3>
+            <p>Hospital</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19233,77.84388" target="_blank">Open Map</a>
+</div>
+
+<!-- 6 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏫</div>
+        <div class="info">
+            <h3>SNR-KALHER Sri Sai Vidyalayam</h3>
+            <p>School</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19241,77.84459" target="_blank">Open Map</a>
+</div>
+
+<!-- 7 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">⛪</div>
+        <div class="info">
+            <h3>SNR-KALHER Church</h3>
+            <p>Church</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19771,77.84397" target="_blank">Open Map</a>
+</div>
+
+<!-- 8 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🕌</div>
+        <div class="info">
+            <h3>SNR-KALHER Masjid</h3>
+            <p>Mosque</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19806,77.84561" target="_blank">Open Map</a>
+</div>
+
+<!-- 9 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛕</div>
+        <div class="info">
+            <h3>SNR-KALHER Hanman Mandir</h3>
+            <p>Temple</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19555,77.84481" target="_blank">Open Map</a>
+</div>
+
+<!-- 10 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏛️</div>
+        <div class="info">
+            <h3>SNR-KALHER RS Events</h3>
+            <p>Function Hall</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19527,77.84491" target="_blank">Open Map</a>
+</div>
+  <!-- 11 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛒</div>
+        <div class="info">
+            <h3>SNR-KALHER Market</h3>
+            <p>Market</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19448,77.84296" target="_blank">Open Map</a>
+</div>
+
+<!-- 12 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏢</div>
+        <div class="info">
+            <h3>SNR-KALHER Gov Off</h3>
+            <p>Government Office</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19329,77.84331" target="_blank">Open Map</a>
+</div>
+
+<!-- 13 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏫</div>
+        <div class="info">
+            <h3>SNR-KALHER ZPHS</h3>
+            <p>School</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19329,77.84331" target="_blank">Open Map</a>
+</div>
+
+<!-- 14 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛣️</div>
+        <div class="info">
+            <h3>SNR-KALHER Main Road</h3>
+            <p>Road</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19045,77.84490" target="_blank">Open Map</a>
+</div>
+
+<!-- 15 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛕</div>
+        <div class="info">
+            <h3>SNR-KALHER Temple</h3>
+            <p>Temple</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19489,77.84420" target="_blank">Open Map</a>
+</div>
+
+<!-- 16 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🛕</div>
+        <div class="info">
+            <h3>SNR-KALHER Ram Mandir</h3>
+            <p>Temple</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19586,77.84436" target="_blank">Open Map</a>
+</div>
+
+<!-- 17 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">📍</div>
+        <div class="info">
+            <h3>SNR-KALHER Gali Adda</h3>
+            <p>Landmark</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19656,77.84406" target="_blank">Open Map</a>
+</div>
+
+<!-- 18 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">👮</div>
+        <div class="info">
+            <h3>SNR-KALHER PS</h3>
+            <p>Police Station</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19421,77.84435" target="_blank">Open Map</a>
+</div>
+
+<!-- 19 -->
+<div class="place">
+    <div class="left">
+        <div class="icon">🏢</div>
+        <div class="info">
+            <h3>SNR-KALHER MeeSeva</h3>
+            <p>MeeSeva</p>
+        </div>
+    </div>
+    <a class="open-btn" href="https://www.google.com/maps?q=18.19356,77.84433" target="_blank">Open Map</a>
+</div>
+  </div>
+
+<footer>
+© 2026 SANGAREDDY DISTRICT - KALHER MANDAL
+</footer>
+
+<script>
+
+function searchPlaces(){
+
+let input=document.getElementById("search").value.toLowerCase();
+
+let places=document.getElementsByClassName("place");
+
+for(let i=0;i<places.length;i++){
+
+let text=places[i].innerText.toLowerCase();
+
+places[i].style.display=text.includes(input)?"flex":"none";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
